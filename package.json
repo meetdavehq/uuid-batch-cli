@@ -1,0 +1,36 @@
+{
+  "name": "uuid-batch-cli",
+  "version": "1.0.0",
+  "description": "Generate one or many RFC 4122 UUID v4 values from the CLI",
+  "type": "module",
+  "bin": {
+    "uuid-batch": "./bin/uuid.js"
+  },
+  "scripts": {
+    "gen": "node bin/uuid.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "uuid",
+    "uuidv4",
+    "cli",
+    "generator"
+  ],
+  "author": {
+    "name": "Dave",
+    "email": "olumefundavid@gmail.com",
+    "url": "https://meetdave.space"
+  },
+  "homepage": "https://meetdave.space",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meetdavehq/uuid-batch-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meetdavehq/uuid-batch-cli/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
